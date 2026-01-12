@@ -696,6 +696,6 @@ The tool is intentionally conservative:
 
 ---
 
-**Made with ❤️ for the AI/ML community by us**
+**Made with ❤️ for the AI/ML community by CHCC @ IIITD**
 
 *Last updated: December 18, 2025*
